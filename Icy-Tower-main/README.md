@@ -1,78 +1,28 @@
-# Icy Tower Game
+# IPET N° 249 "Nicolás Copérnico" · Torre Informática (TP17)
 
-An interactive Icy Tower Game built with JavaScript, HTML, and CSS. Let's come together to contribute or play!
+- **Colegio:** IPET N° 249 "Nicolás Copérnico"
+- **Especialidad:** Informática
+- **Asignatura:** Laboratorio de Programación
+- **Curso:** 6° G
+- **Año:** 2026
+- **Estudiante:** Agustín Rodríguez
 
-## Installation
+## Créditos y Adaptación
+Proyecto basado en el repositorio original de Icy Tower (`chavi362/Icy-Tower`).
+Se adaptó la interfaz (`html/tower.html` y `css/tower.css`) aplicando la paleta institucional del colegio (bordó, amarillo, rojo y blanco), referencias al IPET N° 249 "Nicolás Copérnico" y a la Especialidad en Informática. Además, en `js/tower.js` se incorporó la función `updateInformaticaMilestone()` junto con la modificación en `updateScore()` para mostrar hitos temáticos de Informática por puntaje y otorgar una bonificación de +2 puntos al alcanzar cada hito.
 
-1. Clone the repository to your local machine:git clone https://github.com/chavi362/Icy-Tower.git
-2. Open `Home-page.html` in your preferred web browser.
+## Enlaces del Proyecto
+- **Versión publicada (GitHub Pages):** https://agustinineta.github.io/Ice-Tower-Mine/html/tower.html
+- **Repositorio de GitHub:** https://github.com/Agustinineta/Ice-Tower-Mine
 
-3. Register for the game, enter your name and valid email and password, and proceed.
+## Controles e Instrucciones de Uso
+- **Flecha Izquierda (`←`) / Flecha Derecha (`→`):** Desplazar el personaje hacia los lados.
+- **Flecha Arriba (`↑`):** Saltar entre las plataformas.
+- **Objetivo:** Ascender por los bloques sumando puntaje, superando los hitos de Informática (*Compilación*, *Algoritmos y Lógica*, *Estructuras de Datos*, *Redes y Bases de Datos* y *Producción / IPET 249*) sin caer al fondo de la pantalla.
 
-4. Choose new game
-5. choose your favorite charcter
+## Tabla de Uso de IA
 
-![image](https://github.com/chavi362/Icy-Tower/assets/140444217/c4ab67b1-5c19-4170-8207-7c3fde2ed459) 6. choose your level.
-The level influences the speed the tower blocks are mooving and the distance between each two blocks.
-
-![image](https://github.com/chavi362/Icy-Tower/assets/140444217/4aff9fcb-c4d9-4333-b2b8-61c5e80ec51f) 7. start playing!!!
-This is the instructions for the game, you can find them also in the project itself
-
-![image](https://github.com/chavi362/Icy-Tower/assets/140444217/6fa4d7b2-672a-492a-980a-0298c6cf39c4)
-
-### If you find this project helpful or interesting, please give it a <img src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/5263c3c4-c0f7-4fea-9901-ea084be83615/d9izh8z-bc267973-93af-48ee-a6a6-4ee6c9225bd1.gif?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiJcL2ZcLzUyNjNjM2M0LWMwZjctNGZlYS05OTAxLWVhMDg0YmU4MzYxNVwvZDlpemg4ei1iYzI2Nzk3My05M2FmLTQ4ZWUtYTZhNi00ZWU2YzkyMjViZDEuZ2lmIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.EXdtHcY0K3_YAE6xErW8kOB7M5LqSo9eBgkjhdOgd9s" width="50px">. It means a lot to us!
-
-## Project Structure
-
-The Icy Tower Game project is structured as follows:
-
-```graphql
-./Icy-Tower/*
-  ├─ css/     - # Contains the CSS files for styling the game interface.
-  |
-  ├─ html/    - # Contains the HTML files for the game.
-  |  └─ tower.html - # The actual game interface
-  |
-  ├─ images/  - # Contains all the images for the project.
-  |
-  ├─ js/      - # Contains the JavaScript files that power the game logic.
-  |
-  ├─ CODE_OF_CONDUCT.md
-  ├─ LICENSE
-  └─ README.md
-```
-
-- Note: every html file has css file and js file with its name, they power it and style it, the html files have links for theirs
-
-## Contributing
-
-We welcome contributions from the community to help improve the Icy Tower Game. If you would like to contribute, please follow these steps:
-
-1. Fork the repository.
-
-2. Create a new branch for your feature or bug fix:
-3. Make your changes and ensure they are working properly.
-
-4. Commit your changes:
-5. Push your changes to your forked repository:
-6. Open a pull request on the main repository, describing your changes and explaining why they are valuable.
-
-Please ensure that your contributions adhere to our [Code of Conduct](CODE_OF_CONDUCT.md).
-
-## Contributers
-
-Thank you to:
-
-<a href="https://github.com/chavi362/Icy-Tower/graphs/contributors">
-  <img src="https://contrib.rocks/image?repo=chavi362/Icy-Tower" />
-</a>
-
-## License
-
-This project is licensed under the [MIT License](LICENSE).
-
-## Contact
-
-If you have any questions, suggestions, or issues regarding the Icy Tower Game, please feel free to reach out to us through the [Issues](https://github.com/chavi362/Icy-Tower/issues) section of this repository.
-
-Enjoy the game!
+| Herramienta | Objetivo | Prompt Exacto | Fundamentación (4 Reglas: Claridad, Contexto, Fundamentación y Solicitud de ejemplos) | Verificación / Pruebas |
+| :--- | :--- | :--- | :--- | :--- |
+| Gemini | Adaptar la interfaz (`html/tower.html` y `css/tower.css`) con la identidad y colores del IPET N° 249 | "Necesito adaptar `html/tower.html` y `css/tower.css` del juego Icy Tower para el TP17 del IPET N° 249 'Nicolás Copérnico' (6° G, Informática), aplicando bordó, amarillo, rojo y blanco y referencias al colegio sin romper rutas relativas ni el canvas. Dame el código completo listo para pegar y explicame brevemente qué cambia." | **Claridad:** indica el resultado concreto esperado. **Contexto:** especifica los archivos del proyecto, el juego base y la institución. **Fundamentación:** responde a la consigna del TP17 manteniendo rutas y el canvas funcionando. **Solicitud de ejemplos:** pide el código completo y una explicación breve. | Se guardaron los cambios en `html/tower.html` y `css/tower.css` y se abrió el juego en el navegador: se vieron los colores bordó, rojo, amarillo y blanco, la cabecera del IPET N° 249 y el canvas activo. |
+| Gemini | Agregar hitos temáticos de Informática y bonificación de +2 puntos en `js/tower.js` | "En `js/tower.js` de Icy Tower quiero agregar una función que actualice un cartel de hitos de Informática según el puntaje y sume +2 puntos extra en ciertos hitos, manteniendo la lógica original de bloques y colisiones. Mostrame qué modificar y dame un ejemplo de cómo queda `updateScore()`." | **Claridad:** detalla exactamente la funcionalidad a incorporar. **Contexto:** ubica `js/tower.js` y la mecánica del puntaje. **Fundamentación:** busca cumplir la modificación lógica sin romper colisiones ni bloques. **Solicitud de ejemplos:** solicita ver cómo queda `updateScore()`. | Se probó jugando en el navegador subiendo entre bloques: se actualiza el cartel `#informatica-hito` según el puntaje y se suman +2 puntos al superar los hitos sin repetir el bonus. |
